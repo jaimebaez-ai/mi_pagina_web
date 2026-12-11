@@ -1,9 +1,9 @@
-<?php
+
 /**
- * barra.php - Menú sencillo · TratoSano (Jaime Yosef Baez Medina)
+ * barra.html - Menú sencillo · TratoSano (Jaime Yosef Baez Medina)
  */
 $pag = basename($_SERVER['PHP_SELF'] ?? 'index.php');
-$enHome = ($pag === 'index.php');
+$enHome = ($pag === 'index.html');
 $adm = function_exists('ts_admin') ? ts_admin() : null;
 ?>
 <header class="ts-header">
@@ -14,11 +14,11 @@ $adm = function_exists('ts_admin') ? ts_admin() : null;
             <a href="<?= $enHome ? '#que-es' : 'index.php#que-es' ?>">Información</a>
             <a href="<?= $enHome ? '#tipos' : 'index.php#tipos' ?>">Tipos</a>
             <a href="<?= $enHome ? '#pasos' : 'index.php#pasos' ?>">Qué hacer</a>
-            <a href="encuesta.php" class="<?= $pag === 'encuesta.php' ? 'active' : '' ?>">Encuesta</a>
-            <?php if ($adm): ?>
-                <a href="panel_jaime.php" class="ts-nav-btn <?= $pag === 'panel_jaime.php' ? 'active' : '' ?>">Panel</a>
+            <a href="encuesta.php" class="<?= $pag === 'encuesta.html' ? 'active' : '' ?>">Encuesta</a>
+            <?html if ($adm): ?>
+                <a href="panel_jaime.html" class="ts-nav-btn <?= $pag === 'panel_jaime.html' ? 'active' : '' ?>">Panel</a>
             <?php else: ?>
-                <a href="admin_jaime.php" class="ts-nav-btn <?= $pag === 'admin_jaime.php' ? 'active' : '' ?>">Admin</a>
+                <a href="admin_jaime.html" class="ts-nav-btn <?= $pag === 'admin_jaime.html' ? 'active' : '' ?>">Admin</a>
             <?php endif; ?>
         </nav>
 
